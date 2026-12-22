@@ -1,5 +1,0 @@
-mountpoints:
-  /:
-    url: "https://author-p233644-e2377745.adobeaemcloud.com/bin/franklin.delivery/gra-akash/aem-ue/main"
-    type: "markup"
-    suffix: ".html"
